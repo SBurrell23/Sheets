@@ -97,6 +97,45 @@ become six bars of rests carrying chord symbols, which is what a lead sheet does
 anyway, and it keeps the bar numbers the same as his. Only genuinely empty time,
 with nothing in any track, is dropped.
 
+### Read the meta events first
+
+Later exports carry a **time signature and a key signature** where the first
+three did not. Both are worth having: the time signature settles the meter with
+no detective work, and the key signature gives the sharps or flats.
+
+**The mode byte is not evidence.** Every file in the November batch declared
+`mi=0` (major), and three of the six are plainly minor -- *Brutus* and *Austin*
+in A minor, *Listen to Your Heart* in B minor. The signature tells you how many
+sharps; the bass line and the opening chord tell you which of the two keys that
+signature means. Add a key to `KEYS` in `src/songlib.py` when one is missing;
+`E` and `Bm` went in this way. The key field only prints the signature -- every
+note's spelling comes from the token, so adding a key changes nothing else.
+
+**Set a floor on chord-symbol length.** A pop bass walks: *Austin* steps
+`G - G# - A` and *Brutus* steps `D - D# - E`, a beat each. Those are passing
+notes, not chords. Require a segment to last a beat (often half a bar) before it
+earns a symbol, and let the rest pass.
+
+### When the song changes key
+
+*Listen to Your Heart* lifts a whole step twice -- B minor, C# minor, D# minor --
+and the format stores one key. Three things follow:
+
+- **Chord quality becomes section-dependent.** The same bass root is `Bm` in the
+  first section and `B` in the third. A single pitch-class-to-quality map will
+  quietly write the wrong chord for half the song; split the map by section.
+- **Choose the key by counting, then by sense.** Score each candidate signature
+  by how many notes would need an accidental. Here B minor and D# minor tied at
+  29%, a meaningless middle key scored better, and B minor won because **it is
+  the key the song starts in** -- a reader needs bar 1 to be right.
+- **Spell by the chord, as always.** Pitch class 5 appears only after the
+  modulation: six times as the third of `C#` and ten as the second degree of
+  D# minor. It is `E#` both times, never `F`, however odd that looks under two
+  sharps.
+
+Say in the report where the song modulates and that the later sections are
+carried on accidentals -- it is the one thing a reader will notice immediately.
+
 ### A grid finer than a sixteenth
 
 The format's shortest note is a sixteenth, so check the grid before trusting it:

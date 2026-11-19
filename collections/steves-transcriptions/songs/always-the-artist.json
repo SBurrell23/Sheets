@@ -1,0 +1,385 @@
+{
+  "title": "Always the Artist",
+  "source": "Transcribed by Steve Burrell",
+  "key": "D",
+  "meter": "3/4",
+  "tempo": 122,
+  "bars": [
+    {
+      "chord": "G",
+      "notes": "D5:12~"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:12"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:4 A4:6 F#4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:6 G4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:6 E4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:4 E4:4 F#4:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "E4:6 D4:2 D4:2 D4:2"
+    },
+    {
+      "chord": "F#m",
+      "notes": "B3:4 A3:6 F#4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:2 D4:4 C#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:6 D4:2 B3:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:2 E4:4 F#4:4 E4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:4 D4:4 B4:2 A4:2~"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:2 E4:4 D4:2"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:4 E4:4 E4:4"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:2 D4:4 E4:4 F#4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:6 D4:2 D4:2 D4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:4 D4:4 B3:2 D4:2~"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:2 E4:2 F#4:8"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:6 D4:2 D4:2 B4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:2 F#4:4 E4:4 D4:2"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:8 E4:2 E4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:2 C#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:12"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:4 A4:6 F#4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:6 G4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:6 E4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:4 E4:4 F#4:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "E4:6 D4:2 D4:2 D4:2"
+    },
+    {
+      "chord": "F#m",
+      "notes": "B3:4 A3:6 F#4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:2 C#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:8 D4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 A4:4 F#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:6 F#4:6"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:4 E4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:6 E4:2 F#4:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "E4:6 D4:2 D4:2 D4:2"
+    },
+    {
+      "chord": "F#m",
+      "notes": "B3:4 A3:4 F#4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:2 D4:4 C#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:8 R:2 D4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "C#4:2 D4:4 B3:6"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:4 E4:2 F#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:4 D4:2 D4:4 B4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:2 E4:4 D4:2"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:4 E4:4 E4:4"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:2 D4:4 E4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:4 D4:4 D4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:4 D4:2 B3:4 B3:2"
+    },
+    {
+      "chord": "G",
+      "notes": "D4:4 E4:2 F#4:4 E4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:4 D4:4 B4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:2 E4:4 E4:2~"
+    },
+    {
+      "chord": "A",
+      "notes": "E4:4 E4:4 E4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:4 C#4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:12"
+    },
+    {
+      "chord": "D",
+      "notes": "R:8 D4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 A4:4 F#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:2 F#4:4 E4:4 D4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:2 D4:6 F#4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:6 F#4:6"
+    },
+    {
+      "chord": "Bm",
+      "notes": "E4:4 D4:2 D4:6"
+    },
+    {
+      "chord": "F#m",
+      "notes": "B3:4 A3:4 F#4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:2 D4:4 C#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:4 D4:4 D4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 A4:4 F#4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:4 F#4:2 E4:2~"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:4 A4:2 F#4:2~"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:4 E4:4 F#4:2 E4:2~"
+    },
+    {
+      "chord": "Bm",
+      "notes": "E4:4 D4:4 D4:2 B3:2~"
+    },
+    {
+      "chord": "F#m",
+      "notes": "B3:4 A3:4 F#4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4 D4:4 C#4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "R:4 D4:8~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:8 G3:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A3:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "A3:12"
+    },
+    {
+      "chord": "G",
+      "notes": "B3:12"
+    },
+    {
+      "chord": "D",
+      "notes": "F#3:12"
+    },
+    {
+      "chord": "G",
+      "notes": "B3:4 A3:2 D4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "F#3:12"
+    },
+    {
+      "chord": "G",
+      "notes": "F#4:4 E4:3 D4:1 B3:2 A3:2~"
+    },
+    {
+      "chord": "D",
+      "notes": "A3:12"
+    },
+    {
+      "chord": "G",
+      "notes": "E4:4~ [A]E4:4~ [Bm]E4:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12~"
+    },
+    {
+      "chord": "D",
+      "notes": "D4:12"
+    }
+  ]
+}

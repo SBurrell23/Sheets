@@ -51,6 +51,7 @@ KEYS = {
     'Am': (0,  'minor', 'A', 'Am'),
     'Em': (1,  'minor', 'E', 'Em'),
     'Dm': (-1, 'minor', 'D', 'Dm'),
+    'Bm': (2,  'minor', 'B', 'Bm'),
 }
 SHARP_ORDER = ['F', 'C', 'G', 'D', 'A', 'E', 'B']
 FLAT_ORDER = ['B', 'E', 'A', 'D', 'G', 'C', 'F']

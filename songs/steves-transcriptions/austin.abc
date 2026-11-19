@@ -1,0 +1,27 @@
+X:1
+T:Austin
+C:Dasha, transcribed by Steve Burrell
+M:4/4
+L:1/16
+Q:1/4=115
+K:Am clef=treble
+"Am"z2 A8 A6- | "Am"A2 A6 B,3A3 B,2 | "F"z2 F8 F6- | "F"F2 F6 B,3A,3 B,2 |
+"C"z2 c6 G2c3 G3 | "C"F2 c6 E3D2 G2B,1- | "G"B,2 G4 D4 G3 D3 | "G"B,3G,3 D2 C3G,3 C2 |
+"Am"z2 c2 B4 A8 | "Am"d2e2 d2c2 d4 A2G2 | "F"z2 c2 B4 A8 | "F"d2e2 d2c2 d4 A2G2 |
+"C"z2 c2 d2e1d3 c2 d2e1d1- | "C"d2c2 d2e2 d4 A4 | "G"z2 c2 d2e1d3 c2 d2e1d1- | "G"d2c2 d2e2 d4 A4 |
+"Am"z2 c2 B1G2 A8 z1 | "Am"d2e2 d2c2 d4 A2G2 | "F"z2 c2 B1G2 A8 c1 | "F"d2e2 d2c2 d4 A2G2 |
+"C"d1e2d3 c2 d2e1d3 c2 | "C"d2e1d2 c1 d8 z2 | "G"d2e1d3 c2 d2e1d3 c2 | "G"d2e2 d1c3 d4 e2g2 |
+"Am"a4 e4 e2g2 e2g2 | "Am"a4 e4 c4 e2g2 | "F"a4 f4 f2e2 e2g2 | "F"a4 e4 d1 c4 z1 c2 |
+"C"d1e2d3 c2 d1e2d3 c2 | "C"e2e2 e1d2d3 G4 z1 G1 | "G"d1e2d3 c2 d1e2d3 c2 | "G"e2e2 e2d2 d2c2 e2g2 |
+"Am"a4 e4 e2g2 e2g2 | "Am"a4 e4 c4 e2g2 | "F"a4 f4 f2e2 e2g2 | "F"a4 e4 d1 c4 z1 c2 |
+"C"d1e2d3 c2 d1e2d3 c2 | "C"e2e2 e2d1d3 G4 d2 | "G"d1e2d3 c2 d1e2d1- d4 | "G"e2e2 d2 d6 d2g2 |
+"Am"a8- a2 g4 g2 | "Am"a4 e4 c4 e2g2 | "F"a8- a2 e4 g2 | "F"a4 e4 c8 |
+"C"e2d1e3 d2 e2d1e3 d2 | "C"e2d1e3 d2 c2 A6 | "G"e2d1e3 d2 e2d1e3 d2 | "G"e2d1e3 d2 d2c2 e2g2 |
+"Am"A2e2 d1c2 A8 z1 | "Am"A2e2 d2c2 d4 A4- | "F"A2c2 B1G2 A8 z1 | "F"A2e2 d2c2 d4 A4- |
+"C"A2c2 B3G3 c2 B3G1- | "C"G2e2 d3A3 e2 d3A1- | "G"A2f2 e3d3 g4 d1c1 | "G"d6 e2 e4 e2g2 |
+"Am"a4 e4 e2g2 e2g2 | "Am"a4 e4 c4 e2g2 | "F"a4 f4 f2e2 e2g2 | "F"a4 e4 d1 c4 z1 c2 |
+"C"d2e1d3 c2 d1e2d3 c1e1- | "C"e2e2 e1d2d3 c6 | "G"d1e2d3 c2 d1e2d3 c2 | "G"e2e2 e2d2 d2c2 e2g2 |
+"Am"a4 e4 e2g2 e2g2 | "Am"a4 e4 c4 e2g2 | "F"a4 f4 e2e2 e2g2 | "F"a4 e4 d1 c4 z1 c2 |
+"C"d1e2d3 c2 d1e2d3 c2 | "C"e2e2 e2d1 d6 z1 c2 | "G"d1e2d3 c2 d1e2d1- d4 | "G"e2e2 d2 d6 d2g2 |
+"Am"a4 e6 g2 e2g2 | "Am"a4 e4 c'4 b2g2 | "F"a4 e6 g2 e2g2 | "F"a4 e4 c'4 b4 |
+"C"e16- | "C"e16 | "G"g16- | "G"Hg16 |]

@@ -3858,6 +3858,26 @@ window.PS_MANIFEST = [
     "order": 1,
     "songs": [
      {
+      "slug": "actually-romantic",
+      "title": "Actually Romantic",
+      "key": "D",
+      "meter": "4/4",
+      "tempo": 86,
+      "bars": 56,
+      "source": "Taylor Swift, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/actually-romantic.pdf"
+     },
+     {
+      "slug": "always-the-artist",
+      "title": "Always the Artist",
+      "key": "D",
+      "meter": "3/4",
+      "tempo": 122,
+      "bars": 94,
+      "source": "Transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/always-the-artist.pdf"
+     },
+     {
       "slug": "are-you-happy",
       "title": "Are You Happy?",
       "key": "F",
@@ -3866,6 +3886,26 @@ window.PS_MANIFEST = [
       "bars": 49,
       "source": "Bo Burnham, transcribed by Steve Burrell",
       "pdf": "songs/steves-transcriptions/are-you-happy.pdf"
+     },
+     {
+      "slug": "austin",
+      "title": "Austin",
+      "key": "Am",
+      "meter": "4/4",
+      "tempo": 115,
+      "bars": 80,
+      "source": "Dasha, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/austin.pdf"
+     },
+     {
+      "slug": "brutus",
+      "title": "Brutus",
+      "key": "Am",
+      "meter": "4/4",
+      "tempo": 115,
+      "bars": 68,
+      "source": "Em Beihold, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/brutus.pdf"
      },
      {
       "slug": "cold-in-california",
@@ -3886,6 +3926,26 @@ window.PS_MANIFEST = [
       "bars": 16,
       "source": "Ashe, transcribed by Steve Burrell",
       "pdf": "songs/steves-transcriptions/fun-while-it-lasted.pdf"
+     },
+     {
+      "slug": "listen-to-your-heart",
+      "title": "Listen to Your Heart",
+      "key": "Bm",
+      "meter": "4/4",
+      "tempo": 86,
+      "bars": 118,
+      "source": "Roxette, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/listen-to-your-heart.pdf"
+     },
+     {
+      "slug": "lottery",
+      "title": "Lottery",
+      "key": "G",
+      "meter": "3/4",
+      "tempo": 173,
+      "bars": 156,
+      "source": "Em Beihold, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/lottery.pdf"
      },
      {
       "slug": "please-dont-fall-in-love-with-me",
