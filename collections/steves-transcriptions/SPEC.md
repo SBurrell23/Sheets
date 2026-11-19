@@ -97,6 +97,34 @@ become six bars of rests carrying chord symbols, which is what a lead sheet does
 anyway, and it keeps the bar numbers the same as his. Only genuinely empty time,
 with nothing in any track, is dropped.
 
+### When the staff is genuinely polyphonic
+
+*Funeral* is not a melody track with the odd dyad: it is a whole piano right
+hand, 950 notes, 277 chord onsets and 490 overlaps. **Taking the highest note at
+each onset is wrong here** -- it fires on inner voices that start while the tune
+is still sounding, and trimming the overlaps afterwards shortens real notes.
+
+Build the **skyline** instead: the highest pitch sounding at each moment, read as
+runs. Then **split every run wherever that same pitch is struck again inside it**,
+or three repeated quavers on one note collapse into one long note and two attacks
+vanish. With that second step the result is exact -- all 460 of *Funeral*'s
+melody notes are whole, unmodified notes of the right hand, right pitch, right
+onset, right duration, nothing truncated and nothing invented. Check that
+property explicitly; it is cheap and it is the whole claim.
+
+The 490 notes left behind are the inner voices. A single-line format cannot hold
+them and no amount of cleverness changes that, so **say how many were dropped**.
+Where the tune rests and only accompaniment sounds, the skyline follows the
+accompaniment -- that is a faithful reduction of the top line, not an error, but
+it is why the first seventeen bars of *Funeral* read as a vamp figure.
+
+**A bass that arpeggiates breaks root detection.** *Funeral*'s left hand plays a
+root octave ostinato in some bars and broken triads in others. Per-onset lowest
+note reads `C E C E` out of a C-E-G arpeggio. Take the lowest sounding pitch per
+**half-bar window** instead: coarse enough to swallow an arpeggio, and the few
+stepwise walkdowns it blurs are worth that trade. Say which bars got the coarse
+reading.
+
 ### Read the meta events first
 
 Later exports carry a **time signature and a key signature** where the first

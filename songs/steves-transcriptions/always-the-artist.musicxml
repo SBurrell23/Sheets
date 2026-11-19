@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
   <work><work-title>Always the Artist</work-title></work>
-  <identification><creator type="composer">Transcribed by Steve Burrell</creator></identification>
+  <identification><creator type="composer">Ella Red, transcribed by Steve Burrell</creator></identification>
   <defaults><scaling><millimeters>6.8</millimeters><tenths>40</tenths></scaling></defaults>
   <part-list><score-part id="P1"><part-name>Piano</part-name>
     <score-instrument id="P1-I1"><instrument-name>Piano</instrument-name></score-instrument>
@@ -19,25 +19,11 @@
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
       </harmony>
-      <note><pitch><step>D</step><octave>5</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
-    </measure>
-    <measure number="2">
-      <harmony print-frame="no">
-        <root><root-step>G</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
-      <note><pitch><step>D</step><octave>5</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
-    </measure>
-    <measure number="3">
-      <harmony print-frame="no">
-        <root><root-step>G</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="4">
+    <measure number="2">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -46,8 +32,7 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>G</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="5">
-      <print new-system="yes"/>
+    <measure number="3">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -56,7 +41,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="6">
+    <measure number="4">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -65,7 +50,8 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="7">
+    <measure number="5">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>B</root-step></root>
         <kind text="m">minor</kind>
@@ -75,7 +61,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="8">
+    <measure number="6">
       <harmony print-frame="no">
         <root><root-step>F</root-step><root-alter>1</root-alter></root>
         <kind text="m">minor</kind>
@@ -84,8 +70,7 @@
       <note><pitch><step>A</step><octave>3</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="9">
-      <print new-system="yes"/>
+    <measure number="7">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -94,21 +79,22 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="10">
+    <measure number="8">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="11">
+    <measure number="9">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
     </measure>
-    <measure number="12">
+    <measure number="10">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -117,8 +103,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>B</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="13">
-      <print new-system="yes"/>
+    <measure number="11">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -128,7 +113,7 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="14">
+    <measure number="12">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -138,7 +123,8 @@
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>A</step><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="15">
+    <measure number="13">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -148,7 +134,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="16">
+    <measure number="14">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -157,8 +143,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="17">
-      <print new-system="yes"/>
+    <measure number="15">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -168,14 +153,15 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="18">
+    <measure number="16">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="19">
+    <measure number="17">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -185,7 +171,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="20">
+    <measure number="18">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -195,8 +181,7 @@
       <note><pitch><step>B</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="21">
-      <print new-system="yes"/>
+    <measure number="19">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -205,7 +190,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
     </measure>
-    <measure number="22">
+    <measure number="20">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -215,7 +200,8 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="23">
+    <measure number="21">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -225,7 +211,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="24">
+    <measure number="22">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -234,8 +220,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="25">
-      <print new-system="yes"/>
+    <measure number="23">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -244,36 +229,36 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="26">
+    <measure number="24">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="27">
+    <measure number="25">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
     </measure>
+    <measure number="26">
+      <harmony print-frame="no">
+        <root><root-step>D</root-step></root>
+        <kind text="">major</kind>
+      </harmony>
+      <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
+    </measure>
+    <measure number="27">
+      <harmony print-frame="no">
+        <root><root-step>D</root-step></root>
+        <kind text="">major</kind>
+      </harmony>
+      <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
+    </measure>
     <measure number="28">
-      <harmony print-frame="no">
-        <root><root-step>D</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
-      <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
-    </measure>
-    <measure number="29">
-      <print new-system="yes"/>
-      <harmony print-frame="no">
-        <root><root-step>D</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
-      <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
-    </measure>
-    <measure number="30">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -282,7 +267,8 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="31">
+    <measure number="29">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -291,7 +277,7 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>G</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="32">
+    <measure number="30">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -300,8 +286,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="33">
-      <print new-system="yes"/>
+    <measure number="31">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -310,7 +295,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="34">
+    <measure number="32">
       <harmony print-frame="no">
         <root><root-step>B</root-step></root>
         <kind text="m">minor</kind>
@@ -320,7 +305,8 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="35">
+    <measure number="33">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>F</root-step><root-alter>1</root-alter></root>
         <kind text="m">minor</kind>
@@ -329,7 +315,7 @@
       <note><pitch><step>A</step><octave>3</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="36">
+    <measure number="34">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -338,8 +324,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="37">
-      <print new-system="yes"/>
+    <measure number="35">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -347,7 +332,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="38">
+    <measure number="36">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -356,7 +341,8 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="39">
+    <measure number="37">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -364,7 +350,7 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="40">
+    <measure number="38">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -373,8 +359,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="41">
-      <print new-system="yes"/>
+    <measure number="39">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -383,7 +368,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="42">
+    <measure number="40">
       <harmony print-frame="no">
         <root><root-step>B</root-step></root>
         <kind text="m">minor</kind>
@@ -393,7 +378,8 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
     </measure>
-    <measure number="43">
+    <measure number="41">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>F</root-step><root-alter>1</root-alter></root>
         <kind text="m">minor</kind>
@@ -402,7 +388,7 @@
       <note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="44">
+    <measure number="42">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -411,29 +397,29 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="45">
-      <print new-system="yes"/>
+    <measure number="43">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="46">
+    <measure number="44">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
     </measure>
-    <measure number="47">
+    <measure number="45">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
     </measure>
-    <measure number="48">
+    <measure number="46">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -442,8 +428,7 @@
       <note><rest/><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="49">
-      <print new-system="yes"/>
+    <measure number="47">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -452,7 +437,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>B</step><octave>3</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="50">
+    <measure number="48">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -461,7 +446,8 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="51">
+    <measure number="49">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -471,7 +457,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="52">
+    <measure number="50">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -481,8 +467,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="53">
-      <print new-system="yes"/>
+    <measure number="51">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -491,7 +476,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="54">
+    <measure number="52">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -500,14 +485,15 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="55">
+    <measure number="53">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
     </measure>
-    <measure number="56">
+    <measure number="54">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -516,8 +502,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="57">
-      <print new-system="yes"/>
+    <measure number="55">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -527,7 +512,7 @@
       <note><pitch><step>B</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>B</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="58">
+    <measure number="56">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -537,7 +522,8 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="59">
+    <measure number="57">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -546,7 +532,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="60">
+    <measure number="58">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -556,8 +542,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="61">
-      <print new-system="yes"/>
+    <measure number="59">
       <harmony print-frame="no">
         <root><root-step>A</root-step></root>
         <kind text="">major</kind>
@@ -566,7 +551,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="62">
+    <measure number="60">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -575,29 +560,29 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="63">
+    <measure number="61">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="64">
+    <measure number="62">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
     </measure>
-    <measure number="65">
-      <print new-system="yes"/>
+    <measure number="63">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><rest/><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
     </measure>
-    <measure number="66">
+    <measure number="64">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -605,7 +590,8 @@
       <note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="67">
+    <measure number="65">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -614,7 +600,7 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="68">
+    <measure number="66">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -624,8 +610,7 @@
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="69">
-      <print new-system="yes"/>
+    <measure number="67">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -634,7 +619,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="70">
+    <measure number="68">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -642,7 +627,8 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="71">
+    <measure number="69">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>B</root-step></root>
         <kind text="m">minor</kind>
@@ -651,7 +637,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="72">
+    <measure number="70">
       <harmony print-frame="no">
         <root><root-step>F</root-step><root-alter>1</root-alter></root>
         <kind text="m">minor</kind>
@@ -660,8 +646,7 @@
       <note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="73">
-      <print new-system="yes"/>
+    <measure number="71">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -670,7 +655,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="74">
+    <measure number="72">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -679,7 +664,8 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="75">
+    <measure number="73">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -688,7 +674,7 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
-    <measure number="76">
+    <measure number="74">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -698,8 +684,7 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="77">
-      <print new-system="yes"/>
+    <measure number="75">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -709,7 +694,7 @@
       <note><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="78">
+    <measure number="76">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -719,7 +704,8 @@
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="79">
+    <measure number="77">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>B</root-step></root>
         <kind text="m">minor</kind>
@@ -729,7 +715,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
       <note><pitch><step>B</step><octave>3</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="80">
+    <measure number="78">
       <harmony print-frame="no">
         <root><root-step>F</root-step><root-alter>1</root-alter></root>
         <kind text="m">minor</kind>
@@ -738,8 +724,7 @@
       <note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="81">
-      <print new-system="yes"/>
+    <measure number="79">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -748,7 +733,7 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="82">
+    <measure number="80">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -756,7 +741,8 @@
       <note><rest/><duration>12</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>24</duration><voice>1</voice><type>half</type><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="83">
+    <measure number="81">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
@@ -764,12 +750,26 @@
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="stop"/><duration>24</duration><voice>1</voice><type>half</type><notations><tied type="stop"/></notations></note>
       <note><pitch><step>G</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
     </measure>
-    <measure number="84">
+    <measure number="82">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>A</step><octave>3</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
+    </measure>
+    <measure number="83">
+      <harmony print-frame="no">
+        <root><root-step>D</root-step></root>
+        <kind text="">major</kind>
+      </harmony>
+      <note><pitch><step>A</step><octave>3</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
+    </measure>
+    <measure number="84">
+      <harmony print-frame="no">
+        <root><root-step>G</root-step></root>
+        <kind text="">major</kind>
+      </harmony>
+      <note><pitch><step>B</step><octave>3</octave></pitch><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
     </measure>
     <measure number="85">
       <print new-system="yes"/>
@@ -777,14 +777,16 @@
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
-      <note><pitch><step>A</step><octave>3</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
     </measure>
     <measure number="86">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
       </harmony>
-      <note><pitch><step>B</step><octave>3</octave></pitch><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
+      <note><pitch><step>B</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+      <note><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
     </measure>
     <measure number="87">
       <harmony print-frame="no">
@@ -798,9 +800,11 @@
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
       </harmony>
-      <note><pitch><step>B</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
-      <note><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
-      <note><pitch><step>D</step><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+      <note><pitch><step>E</step><octave>4</octave></pitch><duration>9</duration><voice>1</voice><type>eighth</type><dot/><beam number="1">begin</beam></note>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>16th</type><beam number="1">end</beam><beam number="2">backward hook</beam></note>
+      <note><pitch><step>B</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+      <note><pitch><step>A</step><octave>3</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
     </measure>
     <measure number="89">
       <print new-system="yes"/>
@@ -808,27 +812,9 @@
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
-      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>36</duration><voice>1</voice><type>half</type><dot/></note>
-    </measure>
-    <measure number="90">
-      <harmony print-frame="no">
-        <root><root-step>G</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
-      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
-      <note><pitch><step>E</step><octave>4</octave></pitch><duration>9</duration><voice>1</voice><type>eighth</type><dot/><beam number="1">begin</beam></note>
-      <note><pitch><step>D</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>16th</type><beam number="1">end</beam><beam number="2">backward hook</beam></note>
-      <note><pitch><step>B</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
-      <note><pitch><step>A</step><octave>3</octave></pitch><tie type="start"/><duration>6</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="start"/></notations></note>
-    </measure>
-    <measure number="91">
-      <harmony print-frame="no">
-        <root><root-step>D</root-step></root>
-        <kind text="">major</kind>
-      </harmony>
       <note><pitch><step>A</step><octave>3</octave></pitch><tie type="stop"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="stop"/></notations></note>
     </measure>
-    <measure number="92">
+    <measure number="90">
       <harmony print-frame="no">
         <root><root-step>G</root-step></root>
         <kind text="">major</kind>
@@ -845,15 +831,14 @@
       </harmony>
       <note><pitch><step>E</step><octave>4</octave></pitch><tie type="stop"/><duration>12</duration><voice>1</voice><type>quarter</type><notations><tied type="stop"/></notations></note>
     </measure>
-    <measure number="93">
-      <print new-system="yes"/>
+    <measure number="91">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>
       </harmony>
       <note><pitch><step>D</step><octave>4</octave></pitch><tie type="start"/><duration>36</duration><voice>1</voice><type>half</type><dot/><notations><tied type="start"/></notations></note>
     </measure>
-    <measure number="94">
+    <measure number="92">
       <harmony print-frame="no">
         <root><root-step>D</root-step></root>
         <kind text="">major</kind>

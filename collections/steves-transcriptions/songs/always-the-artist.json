@@ -1,18 +1,10 @@
 {
   "title": "Always the Artist",
-  "source": "Transcribed by Steve Burrell",
+  "source": "Ella Red, transcribed by Steve Burrell",
   "key": "D",
   "meter": "3/4",
   "tempo": 122,
   "bars": [
-    {
-      "chord": "G",
-      "notes": "D5:12~"
-    },
-    {
-      "chord": "G",
-      "notes": "D5:12"
-    },
     {
       "chord": "G",
       "notes": "B4:4 A4:6 F#4:2"

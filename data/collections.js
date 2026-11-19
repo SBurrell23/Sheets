@@ -3873,8 +3873,8 @@ window.PS_MANIFEST = [
       "key": "D",
       "meter": "3/4",
       "tempo": 122,
-      "bars": 94,
-      "source": "Transcribed by Steve Burrell",
+      "bars": 92,
+      "source": "Ella Red, transcribed by Steve Burrell",
       "pdf": "songs/steves-transcriptions/always-the-artist.pdf"
      },
      {
@@ -3926,6 +3926,16 @@ window.PS_MANIFEST = [
       "bars": 16,
       "source": "Ashe, transcribed by Steve Burrell",
       "pdf": "songs/steves-transcriptions/fun-while-it-lasted.pdf"
+     },
+     {
+      "slug": "funeral",
+      "title": "Funeral",
+      "key": "Am",
+      "meter": "4/4",
+      "tempo": 130,
+      "bars": 102,
+      "source": "Ella Red, transcribed by Steve Burrell",
+      "pdf": "songs/steves-transcriptions/funeral.pdf"
      },
      {
       "slug": "listen-to-your-heart",
