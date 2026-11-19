@@ -3983,7 +3983,7 @@ window.PS_MANIFEST = [
       "key": "E",
       "meter": "4/4",
       "tempo": 94,
-      "bars": 91,
+      "bars": 86,
       "source": "Wheatus, transcribed by Steve Burrell",
       "pdf": "songs/steves-transcriptions/teenage-dirtbag.pdf"
      }
