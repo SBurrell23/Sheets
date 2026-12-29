@@ -1,0 +1,15 @@
+X:1
+T:The Gravedigger's Day Off
+C:A holiday nobody expected, inspired by the game Hearthscape
+M:4/4
+L:1/16
+Q:1/4=138
+K:Gm clef=treble
+"Gm"G2A2 B2^c2 d4 d4 | "Gm"e2d2 ^c2d2 B4 G4 | "Cm"c2d2 e2^f2 g4 g4 | "Gm"b2a2 g2^f2 g4 d4 |
+"Eb"e4 g2e2 B4 e4 | "Cm"c4 e2c2 G4 c4 | "D7"^F2A2 c2e2 d4 c4 | "Gm"B4 d4 G4 z4 |
+"Gm"G2A2 B2^c2 d4 d4 | "Gm"e2d2 ^c2d2 B4 G4 | "Cm"c2d2 e2^f2 g4 g4 | "Cm"e2f2 g2e2 c4 z4 |
+"Gm"d2g2 b2g2 d4 B4 | "A7"^c2=e2 g2e2 c4 A4 | "D7"d2c2 A2c2 ^F4 A4 | "Gm"G4 z4 g4 z4 |
+"Bb"d4 d2f2 b4 f4 | "F"a4 f4 c8 | "F"c4 c2f2 a4 f4 | "Bb"b4 f4 d8 |
+"Eb"g4 g2b2 g4 e4 | "Bb"f4 d4 B8 | "Cm"e2d2 c2d2 e4 g4 | "D7"^f4 z4 d4 z4 |
+"Gm"G2A2 B2^c2 d4 d4 | "Gm"e2d2 ^c2d2 B4 G4 | "Cm"c2d2 e2^f2 g4 g4 | "Gm"b2a2 g2^f2 g4 d4 |
+"Cm"e4 c2e2 g4 e4 | "Gm"d4 B2d2 g4 d4 | "D7"c2e2 d2c2 A4 ^F4 | "Gm"G4 d4 HG4 z4 |]

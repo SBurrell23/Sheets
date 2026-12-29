@@ -1,0 +1,138 @@
+{
+  "title": "The Empty Throne",
+  "source": "A kingdom without its king, inspired by the game Hearthscape",
+  "key": "Bm",
+  "meter": "4/4",
+  "pickup": 0,
+  "tempo": 88,
+  "bars": [
+    {
+      "chord": "Bm",
+      "notes": "B4:6 C#5:2 D5:4 F#5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:6 F#5:2 D5:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:6 F#5:2 G5:4 B5:4"
+    },
+    {
+      "chord": "F#",
+      "notes": "A#5:4 F#5:4 C#5:8"
+    },
+    {
+      "chord": "Bm",
+      "notes": "D5:6 C#5:2 B4:4 F#5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "B5:6 A5:2 G5:4 D5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:4 G5:4 F#5:4 E5:4"
+    },
+    {
+      "chord": "F#",
+      "notes": "F#5:12 R:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "B4:6 C#5:2 D5:4 F#5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:6 A5:2 B5:8"
+    },
+    {
+      "chord": "A",
+      "notes": "A5:6 G5:2 E5:4 C#5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:4 F#5:4 A5:8"
+    },
+    {
+      "chord": "G",
+      "notes": "B5:6 A5:2 G5:4 B5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "G5:4 F#5:2 E5:2 B4:8"
+    },
+    {
+      "chord": "F#",
+      "notes": "C#5:4 A#4:4 C#5:4 E5:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "D5:4 C#5:4 B4:8"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:6 G5:2 A5:4 D5:4"
+    },
+    {
+      "chord": "A",
+      "notes": "E5:6 C#5:2 A4:8"
+    },
+    {
+      "chord": "Bm",
+      "notes": "D5:6 E5:2 F#5:4 B4:4"
+    },
+    {
+      "chord": "F#m",
+      "notes": "C#5:12 R:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:4 G5:4 B5:6 A5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:4 F#5:4 D5:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "G5:4 B5:4 E5:4 G5:4"
+    },
+    {
+      "chord": "F#",
+      "notes": "F#5:6 E5:2 C#5:4 A#4:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "B4:6 C#5:2 D5:4 F#5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:6 F#5:2 D5:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:6 F#5:2 G5:4 B5:4"
+    },
+    {
+      "chord": "F#",
+      "notes": "A#5:4 C#6:4 F#5:8"
+    },
+    {
+      "chord": "G",
+      "notes": "B5:4 G5:4 D5:4 G5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:6 F#5:2 G5:4 E5:4"
+    },
+    {
+      "chord": "F#",
+      "notes": "C#5:6 D5:2 C#5:4 A#4:4"
+    },
+    {
+      "chord": "Bm",
+      "notes": "B4:16"
+    }
+  ]
+}

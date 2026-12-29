@@ -4074,6 +4074,16 @@ window.PS_MANIFEST = [
       "pdf": "songs/hearthscape/snow-on-hjolmgard.pdf"
      },
      {
+      "slug": "the-alchemists-kitchen",
+      "title": "The Alchemist's Kitchen",
+      "key": "G",
+      "meter": "4/4",
+      "tempo": 124,
+      "bars": 32,
+      "source": "A potion about to boil over, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-alchemists-kitchen.pdf"
+     },
+     {
       "slug": "the-drowned-bells",
       "title": "The Drowned Bells",
       "key": "Am",
@@ -4082,6 +4092,46 @@ window.PS_MANIFEST = [
       "bars": 32,
       "source": "An underwater ruin, inspired by the game Hearthscape",
       "pdf": "songs/hearthscape/the-drowned-bells.pdf"
+     },
+     {
+      "slug": "the-empty-throne",
+      "title": "The Empty Throne",
+      "key": "Bm",
+      "meter": "4/4",
+      "tempo": 88,
+      "bars": 32,
+      "source": "A kingdom without its king, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-empty-throne.pdf"
+     },
+     {
+      "slug": "the-goblin-auction",
+      "title": "The Goblin Auction",
+      "key": "Dm",
+      "meter": "4/4",
+      "tempo": 120,
+      "bars": 32,
+      "source": "A crooked auction house, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-goblin-auction.pdf"
+     },
+     {
+      "slug": "the-gravediggers-day-off",
+      "title": "The Gravedigger's Day Off",
+      "key": "Gm",
+      "meter": "4/4",
+      "tempo": 138,
+      "bars": 32,
+      "source": "A holiday nobody expected, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-gravediggers-day-off.pdf"
+     },
+     {
+      "slug": "the-haunted-carousel",
+      "title": "The Haunted Carousel",
+      "key": "Am",
+      "meter": "3/4",
+      "tempo": 152,
+      "bars": 32,
+      "source": "A fairground after closing, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-haunted-carousel.pdf"
      },
      {
       "slug": "the-lamp-at-gull-rock",
@@ -4102,6 +4152,16 @@ window.PS_MANIFEST = [
       "bars": 32,
       "source": "A harvest dance, inspired by the game Hearthscape",
       "pdf": "songs/hearthscape/the-last-cart-home.pdf"
+     },
+     {
+      "slug": "the-masked-thief",
+      "title": "The Masked Thief",
+      "key": "Cm",
+      "meter": "4/4",
+      "tempo": 112,
+      "bars": 32,
+      "source": "Tiptoeing over the rooftops, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-masked-thief.pdf"
      },
      {
       "slug": "the-road-to-kingsreach",
@@ -4132,6 +4192,16 @@ window.PS_MANIFEST = [
       "bars": 32,
       "source": "A clockwork toy shop, inspired by the game Hearthscape",
       "pdf": "songs/hearthscape/the-toymakers-window.pdf"
+     },
+     {
+      "slug": "wolves-on-the-high-pass",
+      "title": "Wolves on the High Pass",
+      "key": "Em",
+      "meter": "6/8",
+      "tempo": 116,
+      "bars": 32,
+      "source": "A chase through the snow, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/wolves-on-the-high-pass.pdf"
      }
     ]
    }

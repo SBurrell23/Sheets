@@ -59,6 +59,7 @@ KEYS = {
     'Dm': (-1, 'minor', 'D', 'Dm'),
     'Bm': (2,  'minor', 'B', 'Bm'),
     'Gm': (-2, 'minor', 'G', 'Gm'),
+    'Cm': (-3, 'minor', 'C', 'Cm'),
     'Ddor': (0, 'dorian', 'D', 'Ddor'),   # minor with a natural sixth: no signature, home is D
 }
 SHARP_ORDER = ['F', 'C', 'G', 'D', 'A', 'E', 'B']
