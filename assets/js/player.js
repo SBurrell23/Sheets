@@ -49,8 +49,9 @@
   var MAJOR = ["C","G","F","D","Bb","A","Eb","E","Ab","B","Db","Gb"];
   var MINOR = ["Am","Dm","Em","Gm","Bm","Cm","F#m","Fm","G#m","Bbm","Ebm","C#m"];
 
-  function tonicPc(key) { return PC[key.replace(/m$/, "")]; }
-  function isMinor(key) { return /m$/.test(key); }
+  // "Ddor" is D Dorian: a minor-type key, so it is listed and transposed among the minors.
+  function tonicPc(key) { return PC[key.replace(/(m|dor)$/, "")]; }
+  function isMinor(key) { return /(m|dor)$/.test(key); }
 
   /* ================= collections ================= */
 

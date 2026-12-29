@@ -3994,13 +3994,13 @@ window.PS_MANIFEST = [
  {
   "id": "hearthscape",
   "title": "Hearthscape",
-  "blurb": "Original music from Steve's browser game Hearthscape. One theme for each of its seven lands, exactly as the game plays it.",
+  "blurb": "Original music from Steve's browser game Hearthscape: the theme of each of its seven lands, plus longer tunes inspired by it.",
   "order": 9,
   "sets": [
    {
     "id": "hearthscape",
     "title": "",
-    "label": "Themes of the seven lands",
+    "label": "Game themes, and tunes inspired by them",
     "order": 99,
     "songs": [
      {
@@ -4034,6 +4034,16 @@ window.PS_MANIFEST = [
       "pdf": "songs/hearthscape/lanterns-in-the-gloam.pdf"
      },
      {
+      "slug": "last-train-past-midnight",
+      "title": "Last Train Past Midnight",
+      "key": "Em",
+      "meter": "4/4",
+      "tempo": 132,
+      "bars": 32,
+      "source": "A night train, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/last-train-past-midnight.pdf"
+     },
+     {
       "slug": "mudwallow-market-day",
       "title": "Mudwallow Market Day",
       "key": "Am",
@@ -4044,6 +4054,16 @@ window.PS_MANIFEST = [
       "pdf": "songs/hearthscape/mudwallow-market-day.pdf"
      },
      {
+      "slug": "no-grave-but-the-tide",
+      "title": "No Grave but the Tide",
+      "key": "Gm",
+      "meter": "3/4",
+      "tempo": 138,
+      "bars": 32,
+      "source": "A pirate's farewell, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/no-grave-but-the-tide.pdf"
+     },
+     {
       "slug": "snow-on-hjolmgard",
       "title": "Snow on Hjolmgard",
       "key": "Bm",
@@ -4052,6 +4072,36 @@ window.PS_MANIFEST = [
       "bars": 16,
       "source": "Theme of Frostmarch Tundra, from the game Hearthscape",
       "pdf": "songs/hearthscape/snow-on-hjolmgard.pdf"
+     },
+     {
+      "slug": "the-drowned-bells",
+      "title": "The Drowned Bells",
+      "key": "Am",
+      "meter": "4/4",
+      "tempo": 120,
+      "bars": 32,
+      "source": "An underwater ruin, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-drowned-bells.pdf"
+     },
+     {
+      "slug": "the-lamp-at-gull-rock",
+      "title": "The Lamp at Gull Rock",
+      "key": "Ddor",
+      "meter": "3/4",
+      "tempo": 88,
+      "bars": 32,
+      "source": "A lighthouse in fog, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-lamp-at-gull-rock.pdf"
+     },
+     {
+      "slug": "the-last-cart-home",
+      "title": "The Last Cart Home",
+      "key": "D",
+      "meter": "6/8",
+      "tempo": 112,
+      "bars": 32,
+      "source": "A harvest dance, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-last-cart-home.pdf"
      },
      {
       "slug": "the-road-to-kingsreach",
@@ -4072,6 +4122,16 @@ window.PS_MANIFEST = [
       "bars": 16,
       "source": "Theme of Hearthvale, from the game Hearthscape",
       "pdf": "songs/hearthscape/the-thistlewick-jig.pdf"
+     },
+     {
+      "slug": "the-toymakers-window",
+      "title": "The Toymaker's Window",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": 126,
+      "bars": 32,
+      "source": "A clockwork toy shop, inspired by the game Hearthscape",
+      "pdf": "songs/hearthscape/the-toymakers-window.pdf"
      }
     ]
    }

@@ -1,0 +1,138 @@
+{
+  "title": "Last Train Past Midnight",
+  "source": "A night train, inspired by the game Hearthscape",
+  "key": "Em",
+  "meter": "4/4",
+  "pickup": 0,
+  "tempo": 132,
+  "bars": [
+    {
+      "chord": "Em",
+      "notes": "E4:2 G4:2 B4:2 G4:2 E5:4 D5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "B4:2 D5:2 B4:2 A4:2 G4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "E4:2 G4:2 C5:2 G4:2 E5:4 D5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:2 D5:2 A4:2 G4:2 F#4:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E4:2 G4:2 B4:2 G4:2 E5:4 F#5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:4 F#5:2 D5:2 B4:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "C5:2 E5:2 C5:2 B4:2 A4:4 C5:4"
+    },
+    {
+      "chord": "B7",
+      "notes": "B4:12 R:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "E4:2 G4:2 B4:2 G4:2 E5:4 D5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "B4:2 D5:2 E5:2 D5:2 B4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "E4:2 G4:2 C5:2 E5:2 G5:4 E5:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:6 B4:2 G4:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:2 C5:2 E5:2 C5:2 A5:4 G5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "F#5:2 G5:2 F#5:2 E5:2 B4:8"
+    },
+    {
+      "chord": "B7",
+      "notes": "D#5:4 F#5:2 D#5:2 B4:4 A4:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "G4:4 F#4:4 E4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:12 E5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:6 E5:2 D5:8"
+    },
+    {
+      "chord": "Bm",
+      "notes": "F#5:4 D5:4 B4:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:6 F#5:2 G5:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "A5:8 G5:4 E5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:6 G5:2 A5:8"
+    },
+    {
+      "chord": "G",
+      "notes": "B5:6 A5:2 G5:4 D5:4"
+    },
+    {
+      "chord": "B7",
+      "notes": "F#5:4 D#5:4 B4:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E4:2 G4:2 B4:2 G4:2 E5:4 D5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "B4:2 D5:2 B4:2 A4:2 G4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "E4:2 G4:2 C5:2 G4:2 E5:4 D5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:2 D5:2 F#5:2 D5:2 A5:8"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:4 E5:2 C5:2 G4:4 C5:4"
+    },
+    {
+      "chord": "Am",
+      "notes": "E5:2 C5:2 A4:2 C5:2 E5:4 A4:4"
+    },
+    {
+      "chord": "B7",
+      "notes": "B4:2 D#5:2 F#5:2 D#5:2 B4:4 A4:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "G4:2 F#4:2 E4:12"
+    }
+  ]
+}

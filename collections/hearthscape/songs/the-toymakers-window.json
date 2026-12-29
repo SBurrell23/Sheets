@@ -1,0 +1,138 @@
+{
+  "title": "The Toymaker's Window",
+  "source": "A clockwork toy shop, inspired by the game Hearthscape",
+  "key": "C",
+  "meter": "4/4",
+  "pickup": 0,
+  "tempo": 126,
+  "bars": [
+    {
+      "chord": "C",
+      "notes": "G4:2 C5:2 E5:2 C5:2 G5:4 E5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "F5:2 E5:2 D5:2 E5:2 C5:4 R:4"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:2 C5:2 E5:2 C5:2 A5:4 E5:4"
+    },
+    {
+      "chord": "Dm",
+      "notes": "F5:2 E5:2 D5:2 C#5:2 D5:4 R:4"
+    },
+    {
+      "chord": "G7",
+      "notes": "B4:2 D5:2 F5:2 D5:2 G5:4 F5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "E5:2 D5:2 C5:2 D5:2 E5:4 G4:4"
+    },
+    {
+      "chord": "D7",
+      "notes": "A4:2 C5:2 F#5:2 E5:2 D5:4 C5:4"
+    },
+    {
+      "chord": "G7",
+      "notes": "B4:4 D5:4 G4:4 R:4"
+    },
+    {
+      "chord": "C",
+      "notes": "G4:2 C5:2 E5:2 C5:2 G5:4 E5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "F5:2 E5:2 D5:2 E5:2 C5:4 R:4"
+    },
+    {
+      "chord": "F",
+      "notes": "A4:2 C5:2 F5:2 C5:2 A5:4 F5:4"
+    },
+    {
+      "chord": "Fm",
+      "notes": "Ab5:4 F5:4 C5:4 R:4"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:2 E5:2 C5:2 E5:2 G4:4 E5:4"
+    },
+    {
+      "chord": "D7",
+      "notes": "D5:2 F#5:2 A5:2 F#5:2 D5:4 C5:4"
+    },
+    {
+      "chord": "G7",
+      "notes": "B4:2 C5:2 D5:2 E5:2 F5:4 D5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "C5:4 E5:4 C5:4 R:4"
+    },
+    {
+      "chord": "Am",
+      "notes": "E5:6 D5:2 C5:4 A4:4"
+    },
+    {
+      "chord": "E",
+      "notes": "B4:4 G#4:4 E4:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "C5:6 B4:2 A4:4 C5:4"
+    },
+    {
+      "chord": "E",
+      "notes": "B4:12 R:4"
+    },
+    {
+      "chord": "F",
+      "notes": "A5:6 G5:2 F5:4 C5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "E5:4 G5:4 C5:8"
+    },
+    {
+      "chord": "D7",
+      "notes": "F#5:6 E5:2 D5:4 A4:4"
+    },
+    {
+      "chord": "G7",
+      "notes": "G4:2 A4:2 B4:2 C5:2 D5:2 E5:2 F5:2 F#5:2"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:2 E5:2 C5:2 E5:2 G5:4 E5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "F5:2 E5:2 D5:2 E5:2 C5:4 R:4"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:2 C5:2 E5:2 C5:2 A5:4 E5:4"
+    },
+    {
+      "chord": "Dm",
+      "notes": "F5:2 E5:2 D5:2 C#5:2 D5:4 R:4"
+    },
+    {
+      "chord": "F",
+      "notes": "C6:4 A5:4 F5:4 C5:4"
+    },
+    {
+      "chord": "Fm",
+      "notes": "Ab4:4 C5:4 F5:4 Ab5:4"
+    },
+    {
+      "chord": "G7",
+      "notes": "G5:2 F5:2 E5:2 D5:2 B4:4 D5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "C5:4 G4:4 C5:8"
+    }
+  ]
+}

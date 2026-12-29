@@ -17,7 +17,7 @@ Published at <https://sburrell23.github.io/Sheets/>.
 | **Classical** | Famous classical themes in the public domain, reduced to a single melodic line. Where a piece has no separate tune — Für Elise, Clair de Lune, Canon in D — the arrangement takes the line an ear follows and leaves the accompaniment to the chord symbols. |
 | **Irish & Scottish** | Traditional Irish and Scottish airs, jigs and ballads in the public domain, in two sets. Modal tunes keep their flat sevenths and raised sixths rather than being flattened into major. |
 | **Ragtime & Blues** | Ragtime, early blues and New Orleans jazz in the public domain, in three sets — **Ragtime**, **Blues** and **Other**. Unlike the other collections these are **full arrangements** — every distinct strain of a rag, in playing order, not just the famous one, so they run 60–100 bars. |
-| **Hearthscape** | The theme of each of the seven lands in the browser game [Hearthscape](https://sburrell23.github.io/hearthscape/). Original music, written out **exactly** as the game plays it. |
+| **Hearthscape** | Original music. The theme of each of the seven lands in the browser game [Hearthscape](https://sburrell23.github.io/hearthscape/), written out **exactly** as the game plays it, plus longer tunes inspired by the game. |
 
 Adding another collection means adding one folder with a `collection.json`, a `version.json`,
 a `SPEC.md` and `songs/` (or set folders); the player picks it up automatically and orders

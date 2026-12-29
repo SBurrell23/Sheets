@@ -1,0 +1,138 @@
+{
+  "title": "The Last Cart Home",
+  "source": "A harvest dance, inspired by the game Hearthscape",
+  "key": "D",
+  "meter": "6/8",
+  "pickup": 0,
+  "tempo": 112,
+  "bars": [
+    {
+      "chord": "D",
+      "notes": "F#4:2 A4:2 D5:2 F#5:4 D5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 D5:2 B4:2 G4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 D5:2 F#5:4 E5:2"
+    },
+    {
+      "chord": "A",
+      "notes": "E5:6 C#5:4 A4:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:2 A4:2 D5:2 F#5:4 A5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:2 F#5:2 G5:2 B5:6"
+    },
+    {
+      "chord": "A",
+      "notes": "A5:2 G5:2 E5:2 C#5:4 E5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:2 A4:2 D5:2 F#5:4 D5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 D5:2 B4:2 G4:6"
+    },
+    {
+      "chord": "Bm",
+      "notes": "D5:4 F#5:2 B5:4 A5:2"
+    },
+    {
+      "chord": "F#m",
+      "notes": "A5:4 F#5:2 C#5:6"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 D5:2 G5:2 F#5:4 E5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:2 E5:2 D5:2 A4:6"
+    },
+    {
+      "chord": "A7",
+      "notes": "E5:4 C#5:2 A4:4 C#5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:4 A5:2 A5:2 F#5:2 D5:2"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:4 G5:2 G5:2 E5:2 C5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 C5:2 D5:2 G5:4 D5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:6 A4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:4 A5:2 A5:2 F#5:2 D5:2"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:4 E5:2 C5:4 E5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:2 B4:2 G4:2 B4:4 D5:2"
+    },
+    {
+      "chord": "A",
+      "notes": "E5:6 C#5:6"
+    },
+    {
+      "chord": "D",
+      "notes": "F#4:2 A4:2 D5:2 F#5:4 D5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:2 D5:2 B4:2 G4:6"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 D5:2 F#5:4 E5:2"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:4 G5:2 B5:4 G5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:4 F#5:2 D5:4 F#5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "G5:2 F#5:2 E5:2 D5:4 B4:2"
+    },
+    {
+      "chord": "A7",
+      "notes": "A4:2 B4:2 C#5:2 E5:4 C#5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:2"
+    }
+  ]
+}
