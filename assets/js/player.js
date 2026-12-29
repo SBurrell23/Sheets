@@ -188,7 +188,8 @@
      by 3x against the mark engraved on the score it sits above. */
   function beatMark(meter) {
     if (meter === "2/2") return "\uD834\uDD5E";              // half note
-    if (/\/8$/.test(meter || "")) return "\u2669.";           // dotted quarter
+    // 7/8 has no single beat length, so its tempo is marked in plain quarters.
+    if (/^(6|9|12)\/8$/.test(meter || "")) return "\u2669."; // dotted quarter
     return "\u2669";                                        // quarter
   }
 

@@ -1,0 +1,74 @@
+{
+  "title": "Hammers Under the Mountain",
+  "source": "Theme of Anvil Peaks, from the game Hearthscape",
+  "key": "Em",
+  "meter": "4/4",
+  "pickup": 0,
+  "tempo": 104,
+  "bars": [
+    {
+      "chord": "Em",
+      "notes": "E4:6 F#4:2 G4:4 B4:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "A4:4 G4:2 F#4:2 E4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "G4:6 A4:2 B4:4 C5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 F#4:4 D4:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "E4:6 F#4:2 G4:4 B4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:6 B4:2 G4:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "C5:4 B4:2 A4:2 G4:4 A4:4"
+    },
+    {
+      "chord": "B",
+      "notes": "B4:12 R:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "E5:6 D5:2 B4:4 G4:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "B4:4 A4:2 G4:2 E4:8"
+    },
+    {
+      "chord": "C",
+      "notes": "E5:4 D5:2 C5:2 G4:8"
+    },
+    {
+      "chord": "D",
+      "notes": "A4:4 D5:4 F#5:8"
+    },
+    {
+      "chord": "Em",
+      "notes": "G5:6 F#5:2 E5:4 B4:4"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:4 B4:4 G4:8"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:4 C5:2 B4:2 A4:4 F#4:4"
+    },
+    {
+      "chord": "B",
+      "notes": "E4:12 R:4"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Coins in the Bazaar",
+  "source": "Theme of Sunscour Sands, from the game Hearthscape",
+  "key": "Gm",
+  "meter": "7/8",
+  "pickup": 0,
+  "tempo": 150,
+  "bars": [
+    {
+      "chord": "D",
+      "notes": "D5:4 Eb5:2 F#5:4 G5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:6 G5:2 F#5:2 Eb5:4"
+    },
+    {
+      "chord": "Eb",
+      "notes": "G5:4 F#5:2 Eb5:4 Eb5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:4"
+    },
+    {
+      "chord": "Gm",
+      "notes": "Bb5:4 A5:2 G5:4 Bb5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:6 F#5:4 D5:4"
+    },
+    {
+      "chord": "Cm",
+      "notes": "Eb5:4 F#5:2 G5:2 F#5:2 Eb5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:2 Bb5:2 A5:2 G5:4 A5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D6:6 C6:4 A5:4"
+    },
+    {
+      "chord": "Eb",
+      "notes": "Bb5:2 A5:2 G5:2 F#5:4 G5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:6~ A5:4 R:4"
+    },
+    {
+      "chord": "Gm",
+      "notes": "G5:2 Bb5:2 D6:2 C6:4 Bb5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "A5:2 G5:2 F#5:2 A5:4 D5:4"
+    },
+    {
+      "chord": "Cm",
+      "notes": "G5:2 F#5:2 Eb5:2 C5:4 Eb5:4"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6~ D5:4 R:4"
+    }
+  ]
+}

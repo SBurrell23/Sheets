@@ -17,6 +17,7 @@ Published at <https://sburrell23.github.io/Sheets/>.
 | **Classical** | Famous classical themes in the public domain, reduced to a single melodic line. Where a piece has no separate tune — Für Elise, Clair de Lune, Canon in D — the arrangement takes the line an ear follows and leaves the accompaniment to the chord symbols. |
 | **Irish & Scottish** | Traditional Irish and Scottish airs, jigs and ballads in the public domain, in two sets. Modal tunes keep their flat sevenths and raised sixths rather than being flattened into major. |
 | **Ragtime & Blues** | Ragtime, early blues and New Orleans jazz in the public domain, in three sets — **Ragtime**, **Blues** and **Other**. Unlike the other collections these are **full arrangements** — every distinct strain of a rag, in playing order, not just the famous one, so they run 60–100 bars. |
+| **Hearthscape** | The theme of each of the seven lands in the browser game [Hearthscape](https://sburrell23.github.io/hearthscape/). Original music, written out **exactly** as the game plays it. |
 
 Adding another collection means adding one folder with a `collection.json`, a `version.json`,
 a `SPEC.md` and `songs/` (or set folders); the player picks it up automatically and orders
@@ -155,7 +156,7 @@ either. Internally a bar is summed in **ticks** — thirds of a sixteenth — so
 exactly instead of rounding: a normal note spans `dur * 3`, a note inside a triplet `dur * 2`, and
 a 4/4 bar is 48. MusicXML is emitted at 12 divisions per quarter for the same reason.
 
-A song may set `"meter"` (`4/4`, `3/4`, `2/4`, `6/8`) and `"pickup"` (the length of an upbeat,
+A song may set `"meter"` (`4/4`, `3/4`, `2/4`, `2/2`, `6/8`, `9/8`, `12/8`, or `7/8` beamed 3+2+2) and `"pickup"` (the length of an upbeat,
 in units, which bar 1 must then match exactly). Beaming follows the meter's beat, so 6/8 beams
 in threes.
 
@@ -183,6 +184,8 @@ a default that had only ever been right for the previous set:
 | `maxTieRatio` | — | `0` forbids ties (originals only). Retired for recreations: a tie cannot dodge the bar maths, so the cap only ever forced re-struck notes |
 | `maxTripletBarRatio` | — | `0` forbids triplets (originals only). Retired for the same reason |
 | `allowWideLeaps` | false | `true` demotes the >octave-leap check to an advisory note — in a transcription a wide leap is usually a strain boundary, not a fault |
+| `allowDim7` | false | `true` accepts `dim7` chords. Only Hearthscape sets it; everywhere else a diminished seventh is written `dim` |
+| `fermataOnNote` | false | `true` puts the closing fermata on the last struck note rather than on a rest that follows it |
 | `swing` | false | see below |
 
 ### Recreations are not compositions
@@ -240,7 +243,7 @@ deploys, it never rebuilds.
 
 ## Public domain
 
-Every song on the site is either a traditional melody, a work published early enough to have
+Apart from Steve's Transcriptions and the original music in Hearthscape, every song on the site is either a traditional melody, a work published early enough to have
 fallen out of copyright, or a work whose composer died more than 70 years ago. Each song file
 records its `source` (composer, work and date where known) alongside the words "public domain",
 and that string is printed as the credit line on the engraved score.

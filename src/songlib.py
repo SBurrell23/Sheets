@@ -21,7 +21,13 @@ METERS = {
     '6/8': (12, 6, 6, 8),
     '9/8': (18, 6, 9, 8),     # slip jig
     '12/8': (24, 6, 12, 8),   # slow airs, compound four
+    '7/8': (14, 4, 7, 8),     # tempo is in QUARTERS: its beats are uneven, so there is no
+                              # single beat length to count in
 }
+
+# Meters whose beats are not all one length: the group sizes a bar beams in, in sixteenths.
+# 7/8 is 3+2+2, which is also how abcjs comps it.
+BEAM_GROUPS = {'7/8': (6, 4, 4)}
 
 
 def note_name(m):
@@ -52,6 +58,7 @@ KEYS = {
     'Em': (1,  'minor', 'E', 'Em'),
     'Dm': (-1, 'minor', 'D', 'Dm'),
     'Bm': (2,  'minor', 'B', 'Bm'),
+    'Gm': (-2, 'minor', 'G', 'Gm'),
 }
 SHARP_ORDER = ['F', 'C', 'G', 'D', 'A', 'E', 'B']
 FLAT_ORDER = ['B', 'E', 'A', 'D', 'G', 'C', 'F']
@@ -73,6 +80,11 @@ QUALITIES = {
     # these are beginner-to-intermediate lead sheets, and a reader who wants the
     # full chord can find it in the score. The simplification IS the product.
     # Do not add either back without asking.
+    #
+    # Steve asked for `dim7` back for the Hearthscape set only, whose sheets are written
+    # exactly as the game plays them. validate() rejects it unless a set's version.json
+    # says "allowDim7": true, so everywhere else the rule above still holds.
+    'dim7':   ('diminished-seventh', 'dim7'),
     '6':      ('major-sixth', '6'),
     'm6':     ('minor-sixth', 'm6'),
 }
@@ -302,6 +314,11 @@ def validate(song, expected_bars=BARS_REQUIRED, strict_length=True,
             E.append('bar %d: unknown chord %r (suffix must be one of: %s)'
                      % (i, bar['chord'], ', '.join(repr(q) for q in QUALITIES)))
         evs, err = parse_bar(bar['notes'])
+        if not thresholds.get('allowDim7'):
+            for sym in [bar['chord']] + [e['chord'] for e in evs or [] if e['chord']]:
+                if (parse_chord(sym) or {}).get('qual') == 'dim7':
+                    E.append('bar %d: %s -- this set writes a diminished seventh as plain "dim"'
+                             % (i, sym))
         parsed.append(evs)
         if err:
             E.append('bar %d: %s' % (i, err))
@@ -582,12 +599,35 @@ def _accidental(step, octv, alter, state, defaults):
     return None
 
 
+def _beat_index(pos, beat):
+    """Which beat of the bar a tick position falls in. `beat` is one length, or a
+    tuple of group sizes for a meter whose beats are uneven (see BEAM_GROUPS)."""
+    if not isinstance(beat, tuple):
+        return pos // (beat * TICKS)
+    edge = 0
+    for i, size in enumerate(beat):
+        edge += size * TICKS
+        if pos < edge:
+            return i
+    return len(beat)
+
+
+def _fermata_at(evs, on_note):
+    """Index of the closing bar's event that carries the fermata: its last event, or its
+    last struck note where the set asks for that ("fermataOnNote")."""
+    last = len(evs) - 1
+    if on_note:
+        while last > 0 and evs[last]['rest']:
+            last -= 1
+    return last
+
+
 def _beam_groups(evs, beat=4):
     groups, cur = [], []
     for i, e in enumerate(evs):
         ok = (not e['rest']) and e['dur'] in FLAGS
-        if ok and (not cur or evs[cur[-1]]['pos'] // (beat * TICKS)
-                              == e['pos'] // (beat * TICKS)):
+        if ok and (not cur or _beat_index(evs[cur[-1]]['pos'], beat)
+                              == _beat_index(e['pos'], beat)):
             cur.append(i)
         else:
             if len(cur) > 1:
@@ -618,7 +658,7 @@ def _beam_groups(evs, beat=4):
     return out, gid
 
 
-def to_musicxml(song, swing=False):
+def to_musicxml(song, swing=False, fermata_on_note=False):
     fifths, mode, tonic, _ = KEYS[song['key']]
     defaults = key_defaults(fifths)
     bar_units, beat, beats, beat_type = meter_of(song)
@@ -673,7 +713,8 @@ def to_musicxml(song, swing=False):
                 w('      <direction placement="above"><direction-type><words '
                   'font-style="italic">Shuffle &#8212; swing the eighths</words>'
                   '</direction-type></direction>\n')
-        beams, _gid = _beam_groups(evs, beat)
+        beams, _gid = _beam_groups(evs, BEAM_GROUPS.get(song.get('meter'), beat))
+        hold = _fermata_at(evs, fermata_on_note) if bn == len(bars) else None
         state, pending = {}, song['bars'][bn - 1]['chord']
         for idx, e in enumerate(evs):
             if e['chord']:
@@ -724,7 +765,7 @@ def to_musicxml(song, swing=False):
                 notations.append('<tied type="start"/>')
             if e.get('tup') in ('start', 'stop'):
                 notations.append('<tuplet type="%s" bracket="yes"/>' % e['tup'])
-            if bn == len(bars) and idx == len(evs) - 1:
+            if idx == hold:
                 notations.append('<fermata type="upright"/>')
             if notations:
                 w('<notations>%s</notations>' % ''.join(notations))
@@ -736,7 +777,7 @@ def to_musicxml(song, swing=False):
     return o.getvalue()
 
 
-def to_abc(song, with_title=True, swing=False):
+def to_abc(song, with_title=True, swing=False, fermata_on_note=False):
     fifths, mode, tonic, abckey = KEYS[song['key']]
     defaults = key_defaults(fifths)
     bar_units, beat, beats, beat_type = meter_of(song)
@@ -757,7 +798,8 @@ def to_abc(song, with_title=True, swing=False):
 
     lines, rendered = [], []
     for bn, evs in enumerate(bars, start=1):
-        beams, gid = _beam_groups(evs, beat)
+        beams, gid = _beam_groups(evs, BEAM_GROUPS.get(song.get('meter'), beat))
+        hold = _fermata_at(evs, fermata_on_note) if bn == len(bars) else None
         state, pending = {}, song['bars'][bn - 1]['chord']
         toks, cur, last_in = [], [], -99
         for idx, e in enumerate(evs):
@@ -772,7 +814,7 @@ def to_abc(song, with_title=True, swing=False):
             # group (a quarter and an eighth, say) needs the long form.
             if e.get('tup') == 'start':
                 a += '(3' if e.get('tupn', 3) == 3 else '(3:2:%d' % e['tupn']
-            if bn == len(bars) and idx == len(evs) - 1:
+            if idx == hold:
                 a += 'H'
             if e['rest']:
                 a += 'z%d' % e['dur']

@@ -3990,5 +3990,91 @@ window.PS_MANIFEST = [
     ]
    }
   ]
+ },
+ {
+  "id": "hearthscape",
+  "title": "Hearthscape",
+  "blurb": "Original music from Steve's browser game Hearthscape. One theme for each of its seven lands, exactly as the game plays it.",
+  "order": 9,
+  "sets": [
+   {
+    "id": "hearthscape",
+    "title": "",
+    "label": "Themes of the seven lands",
+    "order": 99,
+    "songs": [
+     {
+      "slug": "coins-in-the-bazaar",
+      "title": "Coins in the Bazaar",
+      "key": "Gm",
+      "meter": "7/8",
+      "tempo": 150,
+      "bars": 16,
+      "source": "Theme of Sunscour Sands, from the game Hearthscape",
+      "pdf": "songs/hearthscape/coins-in-the-bazaar.pdf"
+     },
+     {
+      "slug": "hammers-under-the-mountain",
+      "title": "Hammers Under the Mountain",
+      "key": "Em",
+      "meter": "4/4",
+      "tempo": 104,
+      "bars": 16,
+      "source": "Theme of Anvil Peaks, from the game Hearthscape",
+      "pdf": "songs/hearthscape/hammers-under-the-mountain.pdf"
+     },
+     {
+      "slug": "lanterns-in-the-gloam",
+      "title": "Lanterns in the Gloam",
+      "key": "Am",
+      "meter": "6/8",
+      "tempo": 64,
+      "bars": 16,
+      "source": "Theme of The Gloamwood, from the game Hearthscape",
+      "pdf": "songs/hearthscape/lanterns-in-the-gloam.pdf"
+     },
+     {
+      "slug": "mudwallow-market-day",
+      "title": "Mudwallow Market Day",
+      "key": "Am",
+      "meter": "4/4",
+      "tempo": 108,
+      "bars": 16,
+      "source": "Theme of Drownmoor Bog, from the game Hearthscape",
+      "pdf": "songs/hearthscape/mudwallow-market-day.pdf"
+     },
+     {
+      "slug": "snow-on-hjolmgard",
+      "title": "Snow on Hjolmgard",
+      "key": "Bm",
+      "meter": "4/4",
+      "tempo": 70,
+      "bars": 16,
+      "source": "Theme of Frostmarch Tundra, from the game Hearthscape",
+      "pdf": "songs/hearthscape/snow-on-hjolmgard.pdf"
+     },
+     {
+      "slug": "the-road-to-kingsreach",
+      "title": "The Road to Kingsreach",
+      "key": "Dm",
+      "meter": "4/4",
+      "tempo": 96,
+      "bars": 16,
+      "source": "Theme of Kingsreach, from the game Hearthscape",
+      "pdf": "songs/hearthscape/the-road-to-kingsreach.pdf"
+     },
+     {
+      "slug": "the-thistlewick-jig",
+      "title": "The Thistlewick Jig",
+      "key": "G",
+      "meter": "6/8",
+      "tempo": 115,
+      "bars": 16,
+      "source": "Theme of Hearthvale, from the game Hearthscape",
+      "pdf": "songs/hearthscape/the-thistlewick-jig.pdf"
+     }
+    ]
+   }
+  ]
  }
 ];

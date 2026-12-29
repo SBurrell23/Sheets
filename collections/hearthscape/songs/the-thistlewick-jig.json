@@ -1,0 +1,74 @@
+{
+  "title": "The Thistlewick Jig",
+  "source": "Theme of Hearthvale, from the game Hearthscape",
+  "key": "G",
+  "meter": "6/8",
+  "pickup": 0,
+  "tempo": 115,
+  "bars": [
+    {
+      "chord": "G",
+      "notes": "D5:4 B4:2 G4:4 B4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:4 E5:2 D5:6"
+    },
+    {
+      "chord": "C",
+      "notes": "E5:4 G5:2 E5:4 C5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:6 A4:6"
+    },
+    {
+      "chord": "G",
+      "notes": "B4:4 D5:2 G5:4 F#5:2"
+    },
+    {
+      "chord": "Em",
+      "notes": "G5:4 E5:2 B4:6"
+    },
+    {
+      "chord": "Am",
+      "notes": "C5:4 E5:2 A5:4 G5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "F#5:6 D5:6"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:4 E5:2 C5:4 E5:2"
+    },
+    {
+      "chord": "G",
+      "notes": "D5:4 B4:2 G4:6"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:4 C5:2 E5:4 C5:2"
+    },
+    {
+      "chord": "D",
+      "notes": "D5:4 F#5:2 A5:6"
+    },
+    {
+      "chord": "C",
+      "notes": "G5:2 F#5:2 E5:2 G5:4 E5:2"
+    },
+    {
+      "chord": "Bm",
+      "notes": "D5:4 F#5:2 B4:6"
+    },
+    {
+      "chord": "D7",
+      "notes": "C5:4 A4:2 F#4:4 A4:2"
+    },
+    {
+      "chord": "G",
+      "notes": "G4:6~ G4:4 R:2"
+    }
+  ]
+}

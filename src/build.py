@@ -172,6 +172,7 @@ def main():
                             {'bars': songlib.BARS_REQUIRED, 'label': sid})
             want = cfg.get('bars', songlib.BARS_REQUIRED)
             swing = cfg.get('swing', False)
+            hold = cfg.get('fermataOnNote', False)
             # A set may carry its own SPEC; where the whole collection was written to
             # one brief, the collection-level SPEC.md covers every set in it.
             spec = read_text(os.path.join(sdir, 'SPEC.md')) or read_text(
@@ -208,9 +209,10 @@ def main():
                     print('  note %-26s %s' % (name, notes[0]))
 
                 with io.open(os.path.join(outdir, slug + '.abc'), 'w', encoding='utf-8') as f:
-                    f.write(songlib.to_abc(song, with_title=True, swing=swing))
+                    f.write(songlib.to_abc(song, with_title=True, swing=swing,
+                                           fermata_on_note=hold))
                 xml_path = os.path.join(outdir, slug + '.musicxml')
-                xml_text = songlib.to_musicxml(song, swing=swing)
+                xml_text = songlib.to_musicxml(song, swing=swing, fermata_on_note=hold)
                 with io.open(xml_path, 'w', encoding='utf-8') as f:
                     f.write(xml_text)
 
@@ -246,7 +248,8 @@ def main():
                     # The on-screen score carries its title and credit line, the
                     # way the engraved PDF does. abcjs draws T: and C: for us; the
                     # player sets their sizes so the credit stays subordinate.
-                    'abc': songlib.to_abc(song, with_title=True, swing=swing),
+                    'abc': songlib.to_abc(song, with_title=True, swing=swing,
+                                          fermata_on_note=hold),
                 })
                 total += 1
                 print('  ok   %-26s %-3s %-4s %3d bars  tempo %3d  "%s"'

@@ -1,0 +1,74 @@
+{
+  "title": "Lanterns in the Gloam",
+  "source": "Theme of The Gloamwood, from the game Hearthscape",
+  "key": "Am",
+  "meter": "6/8",
+  "pickup": 0,
+  "tempo": 64,
+  "bars": [
+    {
+      "chord": "Fmaj7",
+      "notes": "E5:6~ E5:2 C5:4"
+    },
+    {
+      "chord": "G6",
+      "notes": "B4:6 D5:2 G5:4"
+    },
+    {
+      "chord": "Em",
+      "notes": "F#5:6~ F#5:2 E5:4"
+    },
+    {
+      "chord": "Am7",
+      "notes": "E5:6~ E5:4 R:2"
+    },
+    {
+      "chord": "Fmaj7",
+      "notes": "A5:6~ A5:2 G5:2 E5:2"
+    },
+    {
+      "chord": "Dm7",
+      "notes": "F5:6 E5:2 D5:4"
+    },
+    {
+      "chord": "Em7",
+      "notes": "B4:4 D5:2~ D5:2 G5:4"
+    },
+    {
+      "chord": "E",
+      "notes": "G#5:6~ G#5:4 R:2"
+    },
+    {
+      "chord": "Am",
+      "notes": "A5:4 B5:2 C6:6"
+    },
+    {
+      "chord": "F",
+      "notes": "A5:6 G5:2 F5:4"
+    },
+    {
+      "chord": "C",
+      "notes": "E5:4 G5:2 C6:6"
+    },
+    {
+      "chord": "G",
+      "notes": "B5:6~ B5:2 D5:4"
+    },
+    {
+      "chord": "Fmaj7",
+      "notes": "C5:4 E5:2 A5:6"
+    },
+    {
+      "chord": "Em7",
+      "notes": "G5:6 E5:2 D5:4"
+    },
+    {
+      "chord": "Dm7",
+      "notes": "F5:4 E5:2 D5:4 C5:2"
+    },
+    {
+      "chord": "Am",
+      "notes": "A4:6~ A4:4 R:2"
+    }
+  ]
+}
