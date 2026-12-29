@@ -130,7 +130,8 @@ them — which matters more with every collection added.
   and tries a range of measures-per-line settings, keeping the airiest layout that fits. Which
   setting wins is not monotonic — it depends on how the remainder falls on the last system — so
   it measures rather than calculates. A dense tune may not reach the cap at a readable note
-  size; then the narrowest layout wins.
+  size; then the narrowest layout wins. A collection written in regular phrases can opt out with
+  `"barsPerLine": 4` in its `collection.json` (Hearthscape does); phones then get half that.
 - A **purple vertical line** marks the note being played. It is an SVG `<line>` appended to
   abcjs's own `<svg>`, so it shares the score's coordinate system — a DOM overlay would drift
   as soon as the responsive SVG rescaled.

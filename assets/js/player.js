@@ -514,7 +514,26 @@
   // it depends on how the remainder falls on the last system -- so try the range
   // and keep the airiest layout that fits. A dense tune may not reach the cap at
   // a readable note size; then we keep the narrowest layout going.
+  // A collection written in strict four-bar phrases can ask for a fixed number of
+  // bars to a line ("barsPerLine" in its collection.json), so each line is one
+  // phrase, as in the PDF. Looked up by the song's own collection, so it holds in
+  // All Songs and Favorites too. A phone gets half: two lines to a phrase.
+  function fixedPerLine() {
+    var home = (window.PS_MANIFEST || []).filter(function (c) { return c.id === song._cid; })[0];
+    var n = home && home.barsPerLine;
+    if (!n) return 0;
+    return (paper.clientWidth || 880) < 560 ? Math.max(1, Math.floor(n / 2)) : n;
+  }
+
   function render() {
+    var fixed = fixedPerLine();
+    if (fixed) {
+      renderWith(fixed);
+      addPlayhead();
+      mapBars();
+      buildTicks();
+      return;
+    }
     var best = null, current = null;
     // On a phone four bars to a line would squeeze each one to ~85px. Let a
     // narrow screen drop to two, so the notes stay legible and the score just

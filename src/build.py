@@ -280,7 +280,8 @@ def main():
         out_sets.sort(key=setkey)
         out_collections.append({'id': cid, 'title': meta.get('title', cid),
                                 'blurb': meta.get('blurb', ''),
-                                'order': meta.get('order', 99), 'sets': out_sets})
+                                'order': meta.get('order', 99), 'sets': out_sets,
+                                'barsPerLine': meta.get('barsPerLine')})
 
     if ms:
         if jobs:
@@ -317,8 +318,11 @@ def main():
                 songs_meta.append({k: v for k, v in sg.items() if k != 'abc'})
             sets_meta.append({'id': s['id'], 'title': s['title'], 'label': s['label'],
                               'order': s['order'], 'songs': songs_meta})
-        manifest.append({'id': c['id'], 'title': c['title'], 'blurb': c['blurb'],
-                         'order': c['order'], 'sets': sets_meta})
+        entry = {'id': c['id'], 'title': c['title'], 'blurb': c['blurb'],
+                 'order': c['order'], 'sets': sets_meta}
+        if c['barsPerLine']:
+            entry['barsPerLine'] = c['barsPerLine']
+        manifest.append(entry)
         path = os.path.join(datadir, c['id'] + '.js')
         with io.open(path, 'w', encoding='utf-8') as f:
             f.write(u'window.PS_DATA = window.PS_DATA || {};\n'

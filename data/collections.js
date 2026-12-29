@@ -4205,6 +4205,7 @@ window.PS_MANIFEST = [
      }
     ]
    }
-  ]
+  ],
+  "barsPerLine": 4
  }
 ];
